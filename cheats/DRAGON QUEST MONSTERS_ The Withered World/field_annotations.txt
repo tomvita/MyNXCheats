@@ -1,0 +1,63 @@
+v1
+AppGameInstance	5C8	monsters (MonsterMap*)	ptr
+Monster	8	HP key	u32
+Monster	C	HP	u32
+Monster	10	MP key	u32
+Monster	14	MP	u32
+Monster	18	Atk key	u32
+Monster	1C	Atk	u32
+Monster	20	Def key	u32
+Monster	24	Def	u32
+Monster	28	Agi key	u32
+Monster	2C	Agi	u32
+Monster	30	Wis key	u32
+Monster	34	Wis	u32
+Monster	38	pair38 key	u32
+Monster	3C	pair38	u32
+Monster	40	pair40 key	u32
+Monster	44	pair40	u32
+Monster	48	pair48 key	u32
+Monster	4C	pair48	u32
+Monster	50	pair50 key	u32
+Monster	54	pair50	u32
+Monster	58	pair58 key	u32
+Monster	5C	pair58	u32
+Monster	70	monster id (map key)	u32
+Monster	78	nickname (std::string; byte 0 = length*2 when short)	u8
+Monster2	8	HP key	u32
+Monster2	C	HP	u32
+Monster2	10	MP key	u32
+Monster2	14	MP	u32
+Monster2	18	Atk key	u32
+Monster2	1C	Atk	u32
+Monster2	20	Def key	u32
+Monster2	24	Def	u32
+Monster2	28	Agi key	u32
+Monster2	2C	Agi	u32
+Monster2	30	Wis key	u32
+Monster2	34	Wis	u32
+Monster2	38	pair38 key	u32
+Monster2	3C	pair38	u32
+Monster2	40	pair40 key	u32
+Monster2	44	pair40	u32
+Monster2	48	pair48 key	u32
+Monster2	4C	pair48	u32
+Monster2	50	pair50 key	u32
+Monster2	54	pair50	u32
+Monster2	58	pair58 key	u32
+Monster2	5C	pair58	u32
+Monster2	70	monster id (map key)	u32
+Monster2	78	nickname (std::string; byte 0 = length*2 when short)	u8
+MonsterHolder	8	shared owners - 1	u64
+MonsterHolder	10	weak owners - 1	u64
+MonsterHolder	18	the Monster	ptr
+MonsterMap	0	first node (lowest id)	ptr
+MonsterMap	8	root node	ptr
+MonsterMap	10	count	u64
+MonsterMapNode	0	left (lower ids)	ptr
+MonsterMapNode	8	right (higher ids)	ptr
+MonsterMapNode	10	parent	ptr
+MonsterMapNode	18	black (red-black tree)	u8
+MonsterMapNode	20	monster id	u64
+MonsterMapNode	28	Monster*	ptr
+MonsterMapNode	30	MonsterHolder* (shared_ptr control block)	ptr
