@@ -1,0 +1,622 @@
+# DRAGON QUEST MONSTERS: The Withered World 1.0.1 (build 0AB1F8E1ADFA5416): every species.
+# id = species id (row of the species table at [main+A7FFA10]), name = English name from the table,
+# wild = 1 when the species has a field spawn row of its own.
+id	wild	name
+0	1	The Trauminator
+1	1	Archdemon
+2	1	Hocus-Poker
+3	1	Hellion
+4	1	Armoured Wartoise
+5	0	Wrecktor
+6	1	Axesaurus
+7	1	Atlas
+8	1	Putrefido
+9	1	Bullfinch
+10	1	Foo Dog
+11	1	Ripped Rabbit
+12	1	Great Argon Lizard
+13	0	Spiked Hare
+14	1	Moosifer
+15	1	Antguzzler
+16	1	Rashaverak
+17	1	Powie Yowie
+18	1	Mischievous Mole
+19	1	Bunicorn
+20	1	Nardragon
+21	0	Well Wisher
+22	0	Dragonthorn
+23	1	Puffpoise
+24	1	Flython
+25	0	Missing Lynx
+26	1	Living Statue
+27	0	Spinchilla
+28	0	Chihuawyrm
+29	1	Estark
+30	1	Soulspawn
+31	0	Aamon
+32	1	Angel Slime
+33	1	Ogre
+34	1	Stark Raven
+35	1	Hammerhood
+36	0	Orc
+37	0	Orc King
+38	1	Bantamweight
+39	1	Fat Rat
+40	1	Winky
+41	1	Suckling Ocker
+42	1	Goodybag
+43	0	Ornery Onion
+44	1	Night Clubber
+45	1	Funghoul
+46	1	Wax Murderer
+47	1	Scarfish
+48	0	Orgodemir
+49	1	Gargoyle
+50	1	Skeleton
+51	0	Skeleton Swordsman
+52	1	Jumping Jackal
+53	1	Clockwork Cuckoo
+54	1	Cyclown
+55	1	Wyrtle
+56	0	Wyrtoise
+57	1	Eggsoskeleton
+58	1	Garuda
+59	1	Robbin' 'Ood
+60	1	Pruslas
+61	1	Gigantes
+62	1	Drakulard
+63	1	Drakularge
+64	1	Cumaulus
+65	1	Grinferno
+66	0	Chimaera
+67	1	Lump Shaman
+68	0	Killerpillar
+69	1	Purrgatroyd
+70	1	Vampire Cat
+71	1	Lieutenant Goresby-Purrvis
+72	1	Odd Cob
+73	0	Great Sabrecat
+74	1	Maniacal Mole
+75	1	Killing Machine
+76	1	Overkilling Machine
+77	1	Überkilling Machine
+78	1	Stump Chump
+79	0	King Jester Slime
+80	1	King Slime
+81	1	King Hydra
+82	1	Liege Lizard
+83	1	Marquis de Léon
+84	1	Walking Corpse
+85	1	Capsichum
+86	1	String Fella
+87	1	Tentacular
+88	1	Succubat
+89	1	Grandpa Slime
+90	0	Luminous Lampling
+91	1	Diamond Slime
+92	1	Ursa Major
+93	1	Great Dragon
+94	0	Hard-Boiled Eggsoskeleton
+95	0	Greygnarl
+96	1	Gremlin
+97	1	Croc-a-Bugle-Doo
+98	1	Crabid
+99	1	Bishop Ladja
+100	1	Fromage Fey
+101	0	Draguar
+102	1	Lieutenant Hootingham-Gore
+103	1	Flapdragon
+104	1	Ghost
+105	1	Balhib
+106	1	Gem Slime
+107	0	Golem
+108	1	Slionheart
+109	1	Komodo
+110	1	Lieutenant Goreham-Hogg
+111	1	Pasty Pastry
+112	1	Sugarstar Slime
+113	1	Gryphon
+114	1	Armoured Scorpion
+115	1	Alarmour
+116	1	Cactiball
+117	0	Restless Armour
+118	1	Hellbound Hair-Raiser
+119	1	Zaptile
+120	1	Coralossus
+121	1	See Urchin
+122	1	Escudogre
+123	1	Admirer
+124	0	Wyrmhole Dragon
+125	1	Brimstone Bulb
+126	1	Crabber Dabber Doo
+127	0	Malroth
+128	1	Bone Baron
+129	1	Knight Abhorrent
+130	1	Candy Cat
+131	1	Dark Sabrecat
+132	1	Dark Sabrecub
+133	1	Shadow
+134	0	Hypothermion
+135	1	Feral Slime
+136	1	Crowgre
+137	0	Mandrake Marshal
+138	1	Skeleton Soldier
+139	1	Silvapithecus
+140	1	Treeface
+141	0	Xenlon
+142	0	Ethereal Serpent
+143	1	Guaardvark
+144	1	Skullrider
+145	1	Skipper
+146	1	Sintaur
+147	1	Cosmic Chimaera
+148	1	Cruelcumber
+149	1	Rubble Slime
+150	0	Stone Golem
+151	1	Mangleclaw
+152	1	Boreal Serpent
+153	0	Snowgre
+154	0	Snowmangler
+155	1	Spiny Slime
+156	1	Peeper
+157	1	Raptile
+158	1	Slime
+159	1	Emperor Slime
+160	1	Snail Slime
+161	0	Goonache Goodie
+162	1	Shogum
+163	1	Jester Slime
+164	0	Slick Slime
+165	1	Slime Stack
+166	1	Shell Slime
+167	1	Buddy Slime
+168	1	Slime Knight
+169	1	Wild Slime
+170	1	Flutter Slime
+171	1	Dragon Slime
+172	0	She-Slime
+173	0	King Cureslime
+174	1	Cyber Slime
+175	1	Tundragster
+176	1	Bilhaw
+177	1	Soy Soldier
+178	1	Stabosaur
+179	1	Phantom Swordsman
+180	1	Zoma
+181	1	Warhog
+182	1	Dark King Slime
+183	1	Dark Slime
+184	1	Nokturnus
+185	1	Dread Dragon
+186	0	King Slick Slime
+187	1	King Squid
+188	0	Overtoad
+189	0	The Time Being
+190	1	Bambooligan
+191	1	Octopot
+192	1	Cursed Crooner
+193	1	Splatypunk
+194	1	Drag Racer
+195	1	Onion Slime
+196	1	Slime Snack
+197	1	Palooka Prawn
+198	1	Fandangow
+199	1	Notso Macho
+200	1	Slimecicle
+201	1	Mad Mollusk
+202	1	Dessert Demon
+203	0	Mortamor
+204	0	Psaro the Manslayer
+205	0	Harmour
+206	1	Shivery Shrubbery
+207	0	Dullahan
+208	1	Headless Horseman
+209	1	Tortoceratops
+210	0	Jargon
+211	1	Great Keeper
+212	1	Bodkin Fletcher
+213	1	Skellyfish
+214	1	Barracuda
+215	1	Weartiger
+216	1	Dracky
+217	1	Drackyma
+218	0	Drake Slime
+219	1	Green Dragon
+220	1	Small Fry
+221	0	Dragon Rider
+222	1	Bongo Drongo
+223	1	Lump Wizard
+224	1	Avian Android
+225	1	Dhoulmagus
+226	1	Sacksquatch
+227	1	Mud Mannequin
+228	1	Mudraker
+229	0	Drohl Drone
+230	1	Don Mole
+231	1	Mitey Oak
+232	1	Ham Shamwitch
+233	1	Night Sneaker
+234	1	Night Knight
+235	0	Fright Knight
+236	1	Woebergine
+237	1	Tuffpoise
+238	1	Prism Peacock
+239	1	Robber Rabbit
+240	1	Meowgician
+241	1	Hargon
+242	1	Scallop Slime
+243	1	Rockbomb
+244	1	Liquid Metal Slime
+245	1	Tyrannoceratops
+246	1	Pazuzu
+247	1	Buffalogre
+248	1	Dread Dragooner
+249	1	Hacksaurus
+250	1	Vegandragora
+251	0	Wing Slime
+252	1	King Bubble Slime
+253	1	Bubble Slime
+254	1	Baramos
+255	1	Noble Gasbagon
+256	0	Hell Niño
+257	1	Beanie Meanie
+258	0	Firebird
+259	1	Bludgerigar
+260	0	Cross Eye
+261	1	Sham Hatwitch
+262	1	Greater Platypunk
+263	1	Dancing Devil
+264	1	Erazor Blade
+265	1	Carnivine
+266	1	Cannibox
+267	1	Jinkster
+268	1	Fuzzy
+269	1	Firn Fiend
+270	1	Feralball
+271	0	Gasbagon
+272	1	Goomulonimbus
+273	1	Damselfly
+274	0	Hellspawn
+275	1	Fromage Fray
+276	1	Bag o' Tricks
+277	1	Khalamari Kid
+278	1	Mottle Slime
+279	0	Mottle She-Slime
+280	1	Kisser
+281	1	Pteranodon
+282	1	Monolog
+283	1	Brownie
+284	1	Black Dragon
+285	1	Scourgette
+286	1	Frostburn
+287	1	Blizzybody
+288	1	Jailcat
+289	1	Goobonce
+290	1	Foebergine
+291	0	Dancing Flame
+292	1	Freezing Fog
+293	1	Toady
+294	1	Imp
+295	1	Great Sabrecub
+296	0	Cureslime
+297	1	Belial
+298	1	Hell Gladiator
+299	1	Hades Condor
+300	0	Abyss Diver
+301	1	Barbatos
+302	1	Sculptrice
+303	0	Killer Gila
+304	1	Soft Serve Spook
+305	1	Healslime
+306	1	Phantom Fencer
+307	1	Baleen Mage
+308	1	Snowbird
+309	0	Grim Rider
+310	1	Boss Troll
+311	1	Box Slime
+312	1	Bone Idol
+313	0	Flamethrower
+314	1	Bobonga
+315	1	Discombombulator
+316	1	Bongo Fandango
+317	1	Boppin' Badger
+318	1	Merman
+319	1	Umbra
+320	1	Demon-at-Arms
+321	1	Superior Slime
+322	1	Morphean Mushroom
+323	1	Muddy Hand
+324	0	Float-o-Copier
+325	1	Jowler
+326	1	Fright Bulb
+327	1	Mummy Boy
+328	1	Pocus Poppet
+329	0	Minidemon
+330	1	Mimic
+331	0	Nimzo
+332	1	Luneyetic
+333	1	Murdaw
+334	0	Iron Maiden
+335	1	Lunatick
+336	1	Bomboulder
+337	1	Mechan-o'-Wyrm
+338	0	Mecha-Mynah
+339	1	Metal King Slime
+340	1	Metal Scorpion
+341	1	Metal Slime
+342	1	Metal Dragon
+343	1	Hunter Mech
+344	1	Metal Slime Knight
+345	1	Firespirit
+346	1	Dora-in-Grey
+347	1	Teeny Sanguini
+348	0	Rotten Cotton
+349	1	Mohawker
+350	0	Leafy Larrikin
+351	1	Platypunk
+352	0	Behemoth Slime
+353	0	Beshemoth Slime
+354	1	Orochi
+355	1	Hellbound Horror
+356	1	Ewwnicorn
+357	1	Napir
+358	0	Magmalice
+359	1	Night Emperor
+360	1	Knight Errant
+361	0	Ramia
+362	1	Hyperanemon
+363	1	Lampling
+364	0	Randolfo the Tyrant
+365	1	Cannonbrawler
+366	1	Krystalinda
+367	1	Mandrake Major
+368	1	Lips
+369	1	The Dragonlord
+370	1	Bodkin Archer
+371	1	Bloodbonnets
+372	1	Tantamount
+373	1	Snipevine
+374	1	Gripevine
+375	1	Gangleclaw
+376	1	Wight King
+377	1	Spitzfire
+378	1	King Kelp
+379	1	Fluffy
+380	1	Scruffy
+381	0	Rhapthorne
+382	0	Barbarus
+383	1	Grincinerator
+384	1	Clobster
+385	1	Equinox
+386	0	Calasmos
+387	1	The Darkling
+388	0	Razerburn
+389	1	Ronin Raccoon
+390	1	The Almighty
+391	0	Scuttle Slime
+392	1	Corvus
+393	0	Mordegon, Lord of Shadows
+394	1	Cauldragon
+395	1	Jasper Unbound
+396	1	Evil Sir Leopold
+397	0	Nelgel the Netherfiend
+398	0	The True Dragonlord
+399	0	The Lord of the Dragovians
+400	1	Jolly Slime
+401	1	Marislime
+402	0	Molten Slime
+403	0	Beastmaster
+404	1	Mottle King Slime
+405	1	Bad Egg
+406	1	Thaumatosaurus
+407	0	King Korol
+408	0	Quack Up
+409	1	Funky Chicken
+410	1	Burr Baby
+411	1	Dracomech
+412	0	Quartzer Pounder
+413	1	Bona Constrictor
+414	1	Bunny Slime
+415	0	Bjørn
+416	0	Drag-Goof
+417	1	Bad Apple
+418	1	Urnexpected
+419	0	Riptide
+420	1	Ruff Ruffian
+421	1	Will-o'-the-Whips
+422	1	Coconut Slime
+423	1	Slon the Rook
+424	1	Kon the Knight
+425	0	Rebjørn
+426	1	Prestidigitator
+427	1	Haunted Housekeeper
+428	1	The Winter Queen
+429	1	Dwight
+430	1	Faux Dowager
+431	1	Man o' War
+432	0	Chillanodon
+433	1	Professaurus
+434	1	Icy Dragling
+435	1	Elysian Dragling
+436	1	Drag-Goon
+437	1	Funky Ferret
+438	1	Flatulent Ferret
+439	1	Sea Dog
+440	1	Hippoblockomus
+441	1	Revaulting Horse
+442	1	Eyevory Tusk-Tusk
+443	0	Dread Squirrel
+444	1	Exterminape
+445	0	Grublin
+446	0	Infanticore
+447	0	Screwy Squirrel
+448	1	Gloomy Grublin
+449	1	Air Duckt
+450	1	Midnight Horknight
+451	1	Chewlip
+452	1	Horknight
+453	0	Vampire Succubat
+454	0	Old Man of the Sea
+455	1	Wizened Wizard
+456	1	Hulagan
+457	1	Samigina
+458	0	Orobas
+459	1	Jerkules
+460	0	Hangelabra
+461	1	Little Devil
+462	1	Jockilles
+463	0	Dangelabra
+464	0	Lethal Armour
+465	1	Drohl Diabolist
+466	0	Dragon Zombie
+467	1	Drakenstein
+468	1	Wisp-o'-Smoke
+469	1	Hex Hellmet
+470	1	Hades Helm
+471	1	Wight Prince
+472	0	Cross Bones
+473	1	Gold Golem
+474	0	Ticking Timeburrm
+475	1	Frighturn
+476	0	Mad Moai
+477	1	Moai Minstrel
+478	1	Sagittar
+479	1	Bite Bulb
+480	1	Gize the Red
+481	1	Rotten Apple
+482	1	Bamboo Bopper
+483	1	Lantenant
+484	1	Seasaur
+485	1	Cactolotl
+486	1	Crested Viper
+487	1	Alabast Dragon
+488	1	Sizzard
+489	0	Indignus
+490	1	Alizarin
+491	1	Fouler Jowler
+492	1	Thwarthog
+493	1	Tongue Fu Fighter
+494	1	Nail Blighter
+495	1	Arachtagon
+496	0	Wooper Trooper
+497	0	Scorpion
+498	1	Smashin' Crab
+499	1	Swarmtroop
+500	1	The Mono-Pod
+501	1	Crabble-Rouser
+502	1	Rantingen Raven
+503	1	Dame Cob
+504	1	Kriller Killer
+505	1	Ashen Ashashin
+506	1	Gracos
+507	1	Gemon
+508	1	Delusionist
+509	1	Greater Dracky
+510	1	Juggular
+511	1	Baron von Bellycose
+512	1	Booga
+513	1	Scummy Mummy
+514	1	Wight Watchman
+515	1	Wight Prowler
+516	0	Rottenweiler
+517	1	Motley Foozler
+518	1	Mouldfish
+519	1	Night Mayor
+520	0	Corpse Corporal
+521	1	Tyriant
+522	1	Gyldygga
+523	0	Cumulus Rex
+524	1	Metal Heavy
+525	0	Smog
+526	1	Penny Pincher
+527	1	Slaughtomaton
+528	1	Red Mist
+529	1	Stainless Scrapper
+530	1	Sky Fry
+531	1	Kamashki
+532	1	Klashmi
+533	1	Damniuni
+534	1	Blamara
+535	1	Hammerhood Honcho
+536	1	See Slug
+537	0	Thespidor
+539	1	Barbarito
+540	1	Enorman
+541	1	Jock Barrow
+542	1	Skeleton
+543	1	Skeleton
+544	1	Katsunari, the Dark Daimyo
+545	1	Giganglati
+546	1	Zorvald
+547	1	Bjørn
+548	1	Imp
+549	1	Snowmangler
+550	1	Green Dragon
+551	1	Stone Golem
+552	1	Overtoad
+553	1	Wight King
+554	1	Pruslas
+555	1	Bjørn
+556	0	Thespidor Revival
+557	1	Slime Balls
+558	1	Bamboo Badboy
+559	0	Jingle Bug
+560	1	Platypup
+561	0	Lucifus, the Fallen Eagle
+562	0	The Archeagle Lucifus
+563	1	The Archeagle Michelos
+564	0	Lucifus, Eagle of Death
+565	0	Fancy Slime Balls
+566	0	Panda Pilgrim
+567	0	Chiron
+568	0	Cosmic Candislime
+569	0	Platygoth
+570	0	Groovy Grouse
+571	0	Corpse Gladiator
+572	0	Malgorhythm
+573	0	Tumbledweeb
+574	0	Crystal Harmonyx
+575	1	Piña Marauder
+576	1	Kingfuschia
+577	0	Mariella
+578	0	The Garboyle
+579	0	Putric Stinkenheimer
+580	0	Robo'sun
+581	0	Lint Varmint
+582	0	Drygon
+583	0	Gander
+584	0	Fowl Beast
+585	0	Phoenix
+586	0	Graven Idol
+587	0	Bones of Baramos
+588	0	Ne'er-Do-Well
+589	0	Greater Platypink
+590	0	Serket
+591	1	King Guzzle Slime
+592	1	Soda Fiend
+593	1	Fizzy Fuzzball
+594	1	Eggsoskeleton-Man
+595	1	V. Great Drackyma
+596	1	Smirking Serpent
+597	1	Family Knight
+598	1	Horationa's Follower
+599	1	Piña Marauder
+600	1	Horationa
+601	1	Normous Enorman
+602	1	Thespidor
+603	1	Thespidor Revival
+604	1	Lord Greyscale
+605	1	Lord Gooberon
+606	1	Lord Blackmane
+607	1	Glaucopteron
+608	1	Lord Rottkorper
+609	1	Lucifus, the Fallen Eagle
+610	1	Lucifus, Eagle of Death
+611	1	Kon the Knight
+612	1	Slon the Rook
+613	1	Bishop Ladja
+614	1	King Korol
+615	1	Nimzo
+616	1	Estark
+617	0	The Archeagle Michelos
+618	0	The Archeagle Lucifus
