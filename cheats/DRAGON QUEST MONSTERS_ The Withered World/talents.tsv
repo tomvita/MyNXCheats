@@ -1,0 +1,323 @@
+# DRAGON QUEST MONSTERS: The Withered World 1.0.1 (build 0AB1F8E1ADFA5416): every talent (skill set).
+# id = talent id (row of the talent table at [main+A7FF9D0], 0x108 a row), name = English name from the table,
+# pick = id + 1, what the Spawn talent cheats write (0 = none: leave that talent slot as the game makes it).
+pick	id	name
+0	-1	(none)
+1	0	Frizz Afficionado
+2	1	Frizz Virtuoso
+3	2	Splash Afficionado
+4	3	Splash Virtuoso
+5	4	Woosh Afficionado
+6	5	Woosh Virtuoso
+7	6	Crag Afficionado
+8	7	Crag Virtuoso
+9	8	Bang Afficionado
+10	9	Bang Virtuoso
+11	10	Crack Afficionado
+12	11	Crack Virtuoso
+13	12	Zap Afficionado
+14	13	Zap Virtuoso
+15	14	Sizz Afficionado
+16	15	Sizz Virtuoso
+17	16	Zam Afficionado
+18	17	Zam Virtuoso
+19	18	Blazer
+20	19	Smart Blazer
+21	20	Chilly Receptionist
+22	21	Frosty Receptionist
+23	22	Shallow Breather
+24	23	Deep Breather
+25	24	Dancer
+26	25	Choreographer
+27	26	Slimer
+28	27	Dragonheart
+29	28	Graveheart
+30	29	Hive Mind
+31	30	Materialist
+32	31	Naturalist
+33	32	Dark Artist
+34	33	Blusterer
+35	34	Nature Child
+36	35	Aquapothecary
+37	36	Spicy Slasher
+38	37	Soggy Slasher
+39	38	Blowy Slasher
+40	39	Stony Slasher
+41	40	Thrill-Seeker
+42	41	Hexcommunicator
+43	42	Speedster
+44	43	Cupid
+45	44	Roaster
+46	45	Mudmonger
+47	46	Power Player
+48	47	Wild Child
+49	48	Outlaw
+50	49	Fighter
+51	50	Martial Maven
+52	51	Magic Maven
+53	52	Blade Maven
+54	53	Good Knight
+55	54	Cutpurse
+56	55	Sweet-Talker
+57	56	Hottie
+58	57	Tongue Twister
+59	58	Assassin
+60	59	Goliath
+61	60	Martyr
+62	61	Mad Scientist
+63	62	Prankster
+64	63	Peacemaker
+65	64	Prince
+66	65	Princess
+67	66	Spearhead
+68	67	Minor Mage
+69	68	Dark Soldier
+70	69	Wise Dragon
+71	70	Wind Dancer
+72	71	Healer
+73	72	Paramedic
+74	73	Soothesayer
+75	74	Sleep Counsellor
+76	75	Toxicologist
+77	76	Alarmist
+78	77	Sucker Puncher
+79	78	Anaesthetist
+80	79	Fortifier
+81	80	Enfeebler
+82	81	Willing Helper
+83	82	Breath Taker
+84	83	Antimagician
+85	84	Defender
+86	85	Barricade
+87	86	Irritant
+88	87	Vexologist
+89	88	Charmer
+90	89	Stinker
+91	90	Paladin
+92	91	Raging Dragon
+93	92	Environmentalist
+94	93	Manipulator
+95	94	Haunter
+96	95	Block Aide
+97	96	Magician
+98	97	Dark Knight
+99	98	Strong Speller
+100	99	Smarty-Pants
+101	100	Annihilator
+102	101	Paragon
+103	102	Wrecker
+104	103	Musclehead
+105	104	Samurai
+106	105	Duelist
+107	106	Maniac
+108	107	Leading Light
+109	108	Slayer
+110	109	Waylayer
+111	110	Destroyer
+112	111	Respirator
+113	112	Fire Chief
+114	113	Cold Snapper
+115	114	Rug Shredder
+116	115	Party Monster
+117	116	Rockin' Roller
+118	117	Pop Idol
+119	118	Firebreather
+120	119	Enthusiast
+121	120	Firebrand
+122	121	Pyrotechnician
+123	122	Refrigerator
+124	123	Demoniac
+125	124	Blighter
+126	125	Dark Horse
+127	126	Evil Genius
+128	127	Agent Provocateur
+129	128	Supersaint
+130	129	Headturner
+131	130	Bobby-Dazzler
+132	131	Pop Diva
+133	132	Heavenly Herald
+134	133	Sparkler
+135	134	Just Ruler
+136	135	Charge Leader
+137	136	Lightning Rod
+138	137	Tempest
+139	138	Vagabond
+140	139	Snow Drifter
+141	140	Bombshell
+142	141	Storm Chaser
+143	142	Mariner
+144	143	Water Baby
+145	144	Bottom Feeder
+146	145	Hardliner
+147	146	Enigma
+148	147	Vaudevillian
+149	148	Airhead
+150	149	Empath
+151	150	Cool Customer
+152	151	Hater
+153	152	Super Naturalist
+154	153	Cleric
+155	154	Heavyweight
+156	155	Bewitcher
+157	156	Illusionist
+158	157	Sneak
+159	158	Hunter
+160	159	Therapist
+161	160	Cure-All
+162	161	Infectious Agent
+163	162	Tormentor
+164	163	Troublemaker
+165	164	Devil's Advocate
+166	165	Nuisance
+167	166	Doomsayer
+168	167	Hardman
+169	168	Self-Defender
+170	169	Mouth Guard
+171	170	Protector
+172	171	Heretic
+173	172	Mystic
+174	173	Sage
+175	174	Grump
+176	175	Breath Worker
+177	176	Hellish Breather
+178	177	Altruist
+179	178	Walking Disaster
+180	179	Warmonger
+181	180	Pest Controller
+182	181	Multidisciplinarian
+183	182	Rug Cutter
+184	183	Rainmaker
+185	184	Sovereign
+186	185	Despot
+187	186	Guru
+188	187	Berserker
+189	188	Monarch Marine
+190	189	The Mono-Pod
+191	190	Tyriant
+192	191	Alizarin
+193	192	Booga
+194	193	Gyldygga
+195	194	Indignus
+196	195	Alabast Dragon
+197	196	Gize the Red
+198	197	Thespidor
+199	198	The Dragonlord
+200	199	Hargon
+201	200	Malroth
+202	201	Aamon
+203	202	Psaro the Manslayer
+204	203	Bishop Ladja
+205	204	King Korol
+206	205	Nimzo
+207	206	Murdaw
+208	207	Mortamor
+209	208	Orgodemir
+210	209	Dhoulmagus
+211	210	Rhapthorne
+212	211	Greygnarl
+213	212	Barbarus
+214	213	Corvus
+215	214	Razerburn
+216	215	Nelgel the Netherfiend
+217	216	Jasper Unbound
+218	217	Mordegon, Lord of Shadows
+219	218	Calasmos
+220	219	Überkilling Machine
+221	220	Fluffy
+222	221	Scruffy
+223	222	Fuzzy Thinker
+224	223	Wyrmhole Dragon
+225	224	Baramos
+226	225	Sagittar
+227	226	Bjørn
+228	227	Randolfo the Tyrant
+229	228	Thespidor Revival
+230	229	Lucifus, the Fallen Eagle
+231	230	Archeagle Lucifus
+232	231	Archeagle Michelos
+233	232	Zoma
+234	233	The Almighty
+235	234	Estark
+236	235	Ramia
+237	236	Lord of the Dragovians
+238	237	Xenlon
+239	238	Nokturnus
+240	239	Chiron
+241	240	Lucifus, Eagle of Death
+242	241	Supreme Healer
+243	242	Air Fryer
+244	243	Storm Brewer
+245	244	Freeze Popper
+246	245	Freezer Burner
+247	246	Hair Splitter
+248	247	Impactor
+249	248	Polariser
+250	249	Perfect Speller
+251	250	Blowhard
+252	251	Muddlemage
+253	252	Shadow Knight
+254	253	Rising Dragon
+255	254	Shiny Dancer
+256	255	Mega Mage
+257	256	Swordmaster
+258	257	Dominator
+259	258	Heavenly Hoofer
+260	259	HP Booster I
+261	260	HP Booster II
+262	261	HP Booster III
+263	262	HP Booster IV
+264	263	MP Booster I
+265	264	MP Booster II
+266	265	MP Booster III
+267	266	MP Booster IV
+268	267	Attack Booster I
+269	268	Attack Booster II
+270	269	Attack Booster III
+271	270	Attack Booster IV
+272	271	Defence Booster I
+273	272	Defence Booster II
+274	273	Defence Booster III
+275	274	Defence Booster IV
+276	275	Agility Booster I
+277	276	Agility Booster II
+278	277	Agility Booster III
+279	278	Agility Booster IV
+280	279	Wisdom Booster I
+281	280	Wisdom Booster II
+282	281	Wisdom Booster III
+283	282	Wisdom Booster IV
+284	283	Frizz Ward
+285	284	Splish Ward
+286	285	Woosh Ward
+287	286	Crag Ward
+288	287	Bang Ward
+289	288	Crack Ward
+290	289	Zap Ward
+291	290	Sizz Ward
+292	291	Zam Ward
+293	292	Debilitation Ducker
+294	293	Bedazzlement Blocker
+295	294	Antimagic Avoider
+296	295	Drain Dodger
+297	296	Poison Preventer
+298	297	Stun Stopper
+299	298	Sleep Suppressor
+300	299	Confusion Controller
+301	300	Paralysis Protector
+302	301	Death Defier
+303	302	Sparkling Warder
+304	303	Hard Warder
+305	304	Holy Warder
+306	305	Magma Shield
+307	306	Glacier Shield
+308	307	Cyclone Shield
+309	308	Chiaroscuro Shield
+310	309	Tremor Shield
+311	310	Fulgurite Shield
+312	311	Sweet Dreamer
+313	312	Captive Taster
+314	313	Freestyler
+315	314	Egg of Steel
+316	315	V. Big Jumper
+317	316	Ally of Convenience
+318	317	Serpentine Soul
