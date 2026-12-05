@@ -1,0 +1,7 @@
+v1
+; DQM The Withered World 1.0.1 (BID 0AB1F8E1ADFA5416): no class names in memory, so vtables are named
+type +0
+back 400
+class M+8E54E60 Monster
+class M+8E54CA8 Monster2          ; same layout, the newest monsters have this vtable
+class M+8E54C70 MonsterHolder     ; shared_ptr control block: the Monster sits inside it at +18
