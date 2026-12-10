@@ -1,0 +1,5 @@
+# pchost toggle keys: [cheat name] = key (F1, Ctrl+F2, Num5, Pad Back+Up). pchost's own,
+# not part of the cheat file; the cheat window and Studio set them.
+[Set charges to 4 when used (including ultimate)] = F1
+[Divine power fills on any gain] = F2
+[Divine power never drains] = F3
