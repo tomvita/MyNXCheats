@@ -6,6 +6,22 @@ The cheat engines built into Eden, Lichii and other yuzu-family emulators miss p
 
 Download and setup: [cheatvm-module](cheatvm-module/README.md)
 
+## Using the PC game cheats
+Some cheats here are for the PC version of a game, not the Switch version. Their TID starts with `FC` (in the first line of the cheat file). They run with **pchost**, a small Windows program that works on 64-bit games. A Switch cheat file does not work on the PC version, or the other way round.
+
+1. Download `pchost_<version>.zip` from the latest [Breeze Studio release](https://github.com/tomvita/Breeze-Studio/releases/latest) and unzip it to a folder of its own.
+2. Start the game, then `pchost.exe`. Type the number of your game in the list it shows.
+3. Press **Ctrl+Alt+C** to show the cheat window, and click **Open cheat folder**.
+4. Download the game's cheat `.txt` file from here and put it in that folder. Keep its name. The cheats show in the window within a second.
+5. Tick a cheat to turn it on. All cheats start off, and your ticks are remembered for the next time.
+
+Good to know:
+- **Keep pchost running while you play.** The cheats stop when it closes. Close it with Ctrl+C or its window's X, not from the Task Manager.
+- **Keys:** click a cheat's **Toggle** cell and press a key to turn it on and off from inside the game, or use **Auto keys** for F1, F2, ... In exclusive fullscreen the cheat window is hidden behind the game, so use keys or borderless window mode.
+- **No cheats in the window?** The file's name must be the same as the one on pchost's `cheat file:` line. If it is not, your game is another version (an update, or another store's copy) and needs its own cheat file.
+- **pchost cannot attach?** If the game runs as administrator, run pchost as administrator too.
+- Use them in single-player only.
+
 ## Game updated? Move the cheats with Breeze
 Breeze (beta128.08 or later) can move cheats made for an earlier version of a game to the new version by itself. Start the updated game, open Breeze's **Cheats** screen, and when it offers `ZL+ZR+X: move N cheats from <old BID>`, press ZL+ZR+X. Breeze writes a cheat file for the new build and tells you which cheats moved, which you should check, and which could not be moved.
 
