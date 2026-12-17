@@ -1,7 +1,7 @@
 # Cheat VM module for emulators
 
 Run this repo's cheats in Eden, Lichii and other yuzu-family emulators, with an in-game
-cheat menu. **Version 1.2.**
+cheat menu. **Version 1.3.**
 
 ## Install in three steps
 
@@ -69,6 +69,8 @@ problem.
 Every version is also a [release named cheatvm <version>](https://github.com/tomvita/MyNXCheats/releases?q=cheatvm&expanded=true)
 with both zips and its source: if a new version gives you trouble, take the previous one there.
 
+- **1.3** (December 17 2026): Y in the menu turns it over, for a game that shows it upside
+  down (Kirby and the Forgotten Land on Switch 2). The choice is kept for that game.
 - **1.2** (November 22 2026): a cheat's writes into the game's code are made once a
   pass, with the value the pass ends with. Two cheats that write the same instruction (one
   changing the other's code cave) no longer rewrite it twice a pass, which on an emulator
@@ -118,7 +120,8 @@ cheat file stays under `sdmc/` as above.
 - **Banner:** after the game's first button press a banner shows for 10 s with the menu
   keys, the title ID and build ID, and how many cheats run.
 - **Menu keys:** change the chord with `menu_keys` in `cheatvm.ini`. Left/Right page
-  through long lists. The game gets no input while the menu is open.
+  through long lists. Y turns the menu over if it is upside down (kept per game as
+  `menu_flip` in `cheatvm.ini`). The game gets no input while the menu is open.
 - **Cheats start off.** Your choices are saved in
   `sdmc/atmosphere/contents/<TID>/cheats/cheatvm_toggles.txt`. Set
   `enabled_by_default = 1` in `cheatvm.ini` to start with all on.
@@ -147,7 +150,7 @@ Check these first:
 - **"not running: no cheat file":** the menu shows the path it looks for; the `<BID>.txt`
   name must match the build ID shown there.
 - **Menu missing or wrong but cheats run:** try `cheatvm_no-menu.zip` and, for an
-  upside-down menu, `menu_flip = 1`.
+  upside-down menu, press Y in the menu.
 
 Include both files when you report a problem.
 
